@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RRON — Connect</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .contact-wrap {
+        max-width: 720px;
+        margin: 24px auto;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="index.html">RRON</a>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="discography.html">DISCOGRAPHY</a></li>
+          <li><a class="active" href="connect.html">CONNECT</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container contact-wrap">
+      <h1 class="fade-in">Connect</h1>
+
+      <form
+        class="simple-form"
+        action="mailto:rronmusic1@gmail.com"
+        method="post"
+        enctype="text/plain"
+        aria-label="Connect form"
+      >
+        <label for="name">Name</label>
+        <input
+          id="name"
+          name="Name"
+          type="text"
+          placeholder="Your name"
+          required
+        />
+
+        <label for="email2">Email</label>
+        <input
+          id="email2"
+          name="Email"
+          type="email"
+          placeholder="you@domain.com"
+          required
+        />
+
+        <label for="reason">Reason</label>
+        <select id="reason" name="Reason" required>
+          <option value="" disabled selected>Select one</option>
+          <option>Booking</option>
+          <option>Collaboration</option>
+        </select>
+
+        <label for="msg">Message</label>
+        <textarea
+          id="msg"
+          name="Message"
+          placeholder="Write a short note..."
+        ></textarea>
+
+        <button class="button" type="submit">Connect with RRON</button>
+      </form>
+
+      <p><a class="button" href="index.html">Back home</a></p>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2025 RRON</p>
+    </footer>
+  </body>
+</html>
